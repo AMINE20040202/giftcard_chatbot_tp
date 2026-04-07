@@ -1,0 +1,37 @@
+[
+    {
+        "code": "ABC123",
+        "balance": 50,
+        "isRedeemed": false,
+        "expiresAt": "2026-12-31",
+        "ownerEmail": null
+    },
+    {
+        "code": "XYZ789",
+        "balance": 100,
+        "isRedeemed": true,
+        "expiresAt": "2026-01-01",
+        "ownerEmail": "user@example.com"
+    },
+    {
+        "code": "HELLO1",
+        "balance": 25,
+        "isRedeemed": false,
+        "expiresAt": "2025-01-01",
+        "ownerEmail": null
+    },
+    {
+        "code": "GIFT2026",
+        "balance": 75,
+        "isRedeemed": false,
+        "expiresAt": "2026-08-15",
+        "ownerEmail": null
+    },
+    {
+        "code": "SUPER50",
+        "balance": 50,
+        "isRedeemed": false,
+        "expiresAt": "2027-12-31",
+        "ownerEmail": null
+    }
+]

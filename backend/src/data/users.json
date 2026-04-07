@@ -1,0 +1,12 @@
+[
+  {
+    "email": "alice@example.com",
+    "password": "$2b$10$hashedpasswordhere",
+    "isValidated": true
+  },
+  {
+    "email": "test@test.com",
+    "password": "$2b$10$YuYqmjqvX5J0USY9cA.04.f0q63V6gEsNGrjen8dPBMLUND6xxgRO",
+    "isValidated": true
+  }
+]
