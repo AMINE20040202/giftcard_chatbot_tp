@@ -142,14 +142,6 @@ This project uses **JSON files as a lightweight database**:
 
 ---
 
-## 👨‍💻 Author
-
-* Name: *Your Name*
-* Project: Gift Card Chatbot System
-* Year: 2026
-
----
-
 ## ✅ Future Improvements
 
 * Use MongoDB or SQL database
